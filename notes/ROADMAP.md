@@ -11,7 +11,7 @@ Status key: [x] done, [~] in progress, [ ] not started
 - [x] Claude Code setup
 - [~] Python fluency: functions, classes, files, errors, testing
 - [ ] Reading documentation and debugging
-- [ ] **Project:** a small Python command-line tool
+- [ ] **Project:** a full-screen terminal typing speed trainer
 
 ## Phase 2: Computer science fundamentals
 - [ ] Data structures and algorithms
