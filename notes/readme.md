@@ -1,1 +1,0 @@
-Notes from my daily education organized by module.
