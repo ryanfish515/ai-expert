@@ -3,7 +3,7 @@
 Study guide for learning AI engineering. Notes are selective: core ideas, key commands, and the non-obvious tips. They are not a record of everything I did.
 
 - [ROADMAP.md](ROADMAP.md): the syllabus and my progress through it
-- [log.md](log.md): one short entry per session
+- [../log.md](../log.md): one short entry per session, kept at the repo root
 - [../projects](../projects/README.md): what I've built. Notes explain; projects prove I understand.
 
 ## Phases

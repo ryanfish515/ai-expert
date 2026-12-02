@@ -10,10 +10,11 @@ Study repo for learning AI engineering. The owner is learning; the goal is under
 
 ## Repo layout
 - `notes/ROADMAP.md`: the syllabus and my progress. Check it to see where I am.
-- `notes/log.md`: one short entry per session, newest at the bottom.
+- `log.md` (repo root): one short entry per session, newest at the bottom.
 - `notes/NN-name/`: topic notes, one folder per roadmap phase (Phase 1 is `01-foundations`).
 - `notes/00-preliminary-investigation/`: Phase 0 research notes on the field, skills and grad programs. Public information only; uses the investigation-note template.
-- `projects/`: hands-on work, one folder per project, indexed in `projects/README.md`.
+- `projects/NN-name/`: hands-on work, one folder per roadmap phase (matching `notes/`), with one folder per project inside. Indexed in `projects/README.md`.
+- `projects/sandbox/`: scratch experiments from any phase.
 
 ## Notes conventions
 - Notes are a study guide: selective, core concepts and commands plus the occasional non-obvious tip. Not a log of everything.

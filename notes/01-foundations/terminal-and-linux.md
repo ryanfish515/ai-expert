@@ -50,6 +50,7 @@ rmdir files
 ## Gotchas
 - The terminal has no file clipboard. Copying and moving files is done with `cp` and `mv`.
 - `rmdir` only removes empty folders. That makes it a safe choice, because it refuses to delete anything still inside.
+- `mv file name` moves the file *into* `name` if a folder by that name exists, and otherwise *renames* the file to `name`. I renamed my typing test to `01-foundations` by accident this way. When I mean a folder, I add a trailing slash (`mv file name/`): if the folder doesn't exist, `mv` errors instead of renaming.
 
 ## Check yourself
 - I'm in `/home/ryguy/ai-expert/notes`. Where does `cd ..` take me, and where does `cd ~` take me?

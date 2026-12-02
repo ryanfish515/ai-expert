@@ -74,7 +74,7 @@ Status key: [x] done, [~] in progress, [ ] not started
 Near the end, pick the strongest two or three projects above and polish them: clear READMEs, tests, and a short write-up of what each one does and what I learned.
 
 ## How I use this file
-- Each phase's notes go in a numbered folder in `notes/` (Phase 0 is `00-preliminary-investigation`, Phase 1 is `01-foundations`). Each session gets a short entry in `notes/log.md`.
+- Each phase's notes go in a numbered folder in `notes/` (Phase 0 is `00-preliminary-investigation`, Phase 1 is `01-foundations`). Each session gets a short entry in `log.md` at the repo root.
 - Projects happen throughout, not only at the end of a phase. When a concept clicks, I build something small that uses it. Each phase's **Project** line is its capstone.
-- Every project gets its own folder in `projects/` with a README, and is listed in `projects/README.md`.
+- Every project gets its own folder with a README, inside its phase folder in `projects/` (like `projects/01-foundations/`),, and is listed in `projects/README.md`.
 - When a topic is understood, not just read about, mark it [x] here. A good test: I've used it in a project and can answer its "Check yourself" questions.

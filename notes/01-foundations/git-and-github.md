@@ -18,7 +18,7 @@ Git records snapshots of a project over time so I can see what changed, when, an
 | Local / remote | Local is the repository on my machine. A remote is a copy hosted elsewhere, such as GitHub. |
 | `origin` | The conventional nickname for the main remote. It is not a branch. `origin/master` means the remote's copy of `master`. |
 | Push | Upload local commits to a remote |
-| Rename vs. delete + add | `git mv` records a move as a rename, so the file's history follows it. A plain `mv` looks to Git like one file deleted and an unrelated new one added. |
+| Rename detection | Git doesn't store renames. When a deleted file and a new file have the same contents, it works out that the file was renamed. After a plain `mv`, `git status` shows a deletion plus an untracked file until I stage both; then it shows `renamed`. `git mv` is a shortcut that moves and stages in one step. |
 
 ## Commands
 
@@ -36,6 +36,7 @@ Git records snapshots of a project over time so I can see what changed, when, an
 | `git mv old new` | Move or rename a file and stage it as a rename |
 | `git ls-files` | List every file Git is tracking |
 | `git log --oneline` | Commit history, one line per commit, newest first |
+| `git log --follow file` | History of one file, including from before it was renamed |
 | `git remote add origin URL` | Link the local repository to a remote |
 | `git remote -v` | List remotes and their URLs (`-v` for verbose) |
 | `git branch` | List branches. The current one is marked with `*`. |
@@ -69,7 +70,7 @@ Branching: circles are commits, arrows point forward in time. `nice_feature` bra
 - What is the difference between the working directory, the staging area and a commit?
 - I edit a file and run `git commit -m "fix"`, but nothing is committed. Why?
 - Is `origin` a branch? What does `origin/master` refer to?
-- Why use `git mv` instead of `mv` when renaming a tracked file?
+- I moved a tracked file with plain `mv`, and `git status` shows it deleted plus a new untracked file. What do I run so Git shows it as renamed, and why does that work?
 
 ## Related
 - [terminal-and-linux.md](terminal-and-linux.md): `mv` and paths
