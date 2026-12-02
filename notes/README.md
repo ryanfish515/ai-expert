@@ -8,6 +8,7 @@ Study guide for learning AI engineering. Notes are selective: core ideas, key co
 
 ## Phases
 
+- [00-preliminary-investigation](00-preliminary-investigation/README.md): the field, relevant skills, graduate programs
 - [01-foundations](01-foundations/README.md): terminal, Python, environments, git, Claude Code
 
 ## How these notes are organized
@@ -49,6 +50,27 @@ Rules:
 - The summary and **Key ideas** are always present. The other sections appear only when they have content, but always in this order.
 - **Commands** is for anything typed exactly: shell commands, Python syntax, keyboard shortcuts. Math topics can use it for formulas, or skip it.
 - **Check yourself** questions should be answerable from the note without rereading it, and should test understanding ("why"), not just recall ("what").
+
+## Investigation note template
+
+Used in `00-preliminary-investigation/` instead of the topic template.
+
+```markdown
+# Title
+
+## Question
+The open question this note answers, and which decision it feeds.
+
+## Findings
+| Item | Detail | Source |
+|---|---|---|
+
+## Decision
+What I decided, or "not yet, because...".
+
+## Next action
+One concrete step.
+```
 
 ## Log entry template
 

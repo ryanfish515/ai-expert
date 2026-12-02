@@ -16,3 +16,11 @@ One short entry per session, newest at the bottom. The log points to notes and p
 - **Decisions:** notes follow the templates in [README.md](README.md). Projects happen throughout each phase, not only as a capstone at the end.
 - **Still fuzzy:**
 - **Next:** review this restructure with `git diff` and commit it. Then Python fluency, with a first small project.
+
+## 2026-12-01
+- **Goal:** set up a plan for researching my route, then start hand-coding Python.
+- **Learned:** `input()`, module vs. function (`time` vs. `time.time()`), timing with two `time.time()` readings, `str()`, `round()`, `len()`, `/` vs. `//`, `if` and `while` loops, reading a traceback from its last line, and the shell `$` prompt vs. the Python `>>>` prompt. Notes not written yet; they go in [python-and-pip](01-foundations/python-and-pip.md).
+- **Built:** a working typing test with time, WPM and retry on mistakes ([typing-test-simple.py](../projects/typing-test-simple.py)), written by hand. Also set up [Phase 0: Preliminary investigation](00-preliminary-investigation/README.md) for researching the field, skills and grad programs.
+- **Decisions:** add Phase 0 for information gathering, with rules so planning never replaces building. Moved personal context into Claude Code's private files instead of this public repo. WPM uses the standard 5 characters per word. A retry restarts the timer.
+- **Still fuzzy:** when to use `while True` with `break` vs. a condition; f-strings (seen, not used yet).
+- **Next:** write today's Python notes in my own words. Move the typing test into `projects/typing-trainer/`, add its README, and list it in [projects/README.md](../projects/README.md). Retype the clean version by hand. Planning: start `grad-programs.md` in Phase 0.

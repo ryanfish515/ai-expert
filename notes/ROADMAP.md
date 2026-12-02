@@ -4,6 +4,12 @@ Syllabus for learning AI engineering. Phases build on each other, but later phas
 
 Status key: [x] done, [~] in progress, [ ] not started
 
+## Phase 0: Preliminary investigation
+- [ ] The AI/ML field: roles and where it's heading, especially medical imaging
+- [ ] Skills those roles ask for
+- [ ] Graduate programs: what they expect and offer (OMSCS, UTK, others)
+- [ ] **Project:** a revised roadmap based on what I found, with the open questions closed or decided
+
 ## Phase 1: Working foundations
 - [x] Terminal basics
 - [x] Virtual environments
@@ -68,7 +74,7 @@ Status key: [x] done, [~] in progress, [ ] not started
 Near the end, pick the strongest two or three projects above and polish them: clear READMEs, tests, and a short write-up of what each one does and what I learned.
 
 ## How I use this file
-- Each phase's notes go in a numbered folder in `notes/` (Phase 1 is `01-foundations`). Each session gets a short entry in `notes/log.md`.
+- Each phase's notes go in a numbered folder in `notes/` (Phase 0 is `00-preliminary-investigation`, Phase 1 is `01-foundations`). Each session gets a short entry in `notes/log.md`.
 - Projects happen throughout, not only at the end of a phase. When a concept clicks, I build something small that uses it. Each phase's **Project** line is its capstone.
 - Every project gets its own folder in `projects/` with a README, and is listed in `projects/README.md`.
 - When a topic is understood, not just read about, mark it [x] here. A good test: I've used it in a project and can answer its "Check yourself" questions.
